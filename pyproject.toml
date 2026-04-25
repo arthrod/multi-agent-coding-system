@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12.9"
 dependencies = [
     "terminal-bench",
-    "litellm>=1.72.6",
+    "litellm>=1.83.7",
     "pyyaml>=6.0.2",
     "pydantic>=2.11.5",
 ]
